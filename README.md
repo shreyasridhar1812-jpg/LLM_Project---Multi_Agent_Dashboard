@@ -129,7 +129,7 @@ The current training notebook uses a short `max_steps=50` run and a sequence len
 - **Memory is local and shared.** The current memory file stores only the last five interactions and is not separated by user.
 - **Feedback collection is a prototype.** The feedback UI may not reliably retain the generated response as the preferred example when the feedback button is clicked in a separate Streamlit rerun.
 - **The fine-tuned model is not automatically used by the dashboard.** The application currently calls the Ollama model names configured in `ollama_client.py`.
-- **No full end-to-end test is claimed here.** The Python files and notebook structure were inspected, but the complete application and GPU training workflow have not been run in this environment.
+
 
 ## Data, privacy, and licensing
 
