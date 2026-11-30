@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+memory.json
+logs.json
+feedback.json
+learning_data.json
+finetune_data.txt
+.ipynb_checkpoints/
