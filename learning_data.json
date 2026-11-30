@@ -1,0 +1,93 @@
+[
+    {
+        "query": "Explain how photosynthesis works and why it is important for life on Earth. Include the main stages and key outputs",
+        "preferred_output": "",
+        "rating": 5,
+        "timestamp": "2026-05-08T06:43:04.639348",
+        "source": "user"
+    },
+    {
+        "query": "Explain how photosynthesis works and why it is important for life on Earth. Include the main stages and key outputs",
+        "preferred_output": "",
+        "rating": 5,
+        "timestamp": "2026-05-08T06:43:11.725668",
+        "source": "user"
+    },
+    {
+        "query": "Explain how photosynthesis works and why it is important for life on Earth. Include the main stages and key outputs",
+        "preferred_output": "",
+        "rating": 3,
+        "timestamp": "2026-05-08T06:43:18.909464",
+        "source": "user"
+    },
+    {
+        "query": "Two transactions T1 and T2 are executing concurrently. T1 reads a value and T2 updates it before T1 commits. Explain what anomaly can occur and how locking prevents it.",
+        "preferred_output": "",
+        "rating": 5,
+        "timestamp": "2026-05-08T07:30:16.439418",
+        "source": "user"
+    },
+    {
+        "query": "Two transactions T1 and T2 are executing concurrently. T1 reads a value and T2 updates it before T1 commits. Explain what anomaly can occur and how locking prevents it.",
+        "preferred_output": "",
+        "rating": 5,
+        "timestamp": "2026-05-08T07:30:20.556032",
+        "source": "user"
+    },
+    {
+        "query": "Two transactions T1 and T2 are executing concurrently. T1 reads a value and T2 updates it before T1 commits. Explain what anomaly can occur and how locking prevents it.",
+        "preferred_output": "",
+        "rating": 2,
+        "timestamp": "2026-05-08T07:30:25.912128",
+        "source": "user"
+    },
+    {
+        "query": "Explain how a B+ tree is used in database indexing and why it is preferred over a binary search tree in DBMS.",
+        "preferred_output": "",
+        "rating": 5,
+        "timestamp": "2026-05-08T09:20:43.689264",
+        "source": "user"
+    },
+    {
+        "query": "Explain how a B+ tree is used in database indexing and why it is preferred over a binary search tree in DBMS.",
+        "preferred_output": "",
+        "rating": 5,
+        "timestamp": "2026-05-08T09:20:48.151462",
+        "source": "user"
+    },
+    {
+        "query": "Explain how a B+ tree is used in database indexing and why it is preferred over a binary search tree in DBMS.",
+        "preferred_output": "",
+        "rating": 4,
+        "timestamp": "2026-05-08T09:20:53.821286",
+        "source": "user"
+    },
+    {
+        "query": "Can you calculate the 15th Fibonacci number using a Python script, then search the web to find out who discovered the Fibonacci sequence, and finally combine these two facts into a short summary",
+        "preferred_output": "",
+        "rating": 3,
+        "timestamp": "2026-05-08T09:49:32.526051",
+        "source": "user"
+    },
+    {
+        "query": "Can you calculate the 15th Fibonacci number using a Python script, then search the web to find out who discovered the Fibonacci sequence, and finally combine these two facts into a short summary",
+        "preferred_output": "",
+        "rating": 5,
+        "timestamp": "2026-05-08T09:49:37.110906",
+        "source": "user"
+    },
+    {
+        "query": "Can you calculate the 15th Fibonacci number using a Python script, then search the web to find out who discovered the Fibonacci sequence, and finally combine these two facts into a short summary",
+        "preferred_output": "",
+        "rating": 5,
+        "timestamp": "2026-05-08T09:49:39.361176",
+        "source": "user"
+    },
+    {
+        "query": "Explain how photosynthesis works and why it is important for life on Earth. Include the main stages and key outputs.",
+        "preferred_output": "",
+        "rating": 5,
+        "timestamp": "2026-05-08T12:39:49.405450",
+        "source": "user"
+    }
+]

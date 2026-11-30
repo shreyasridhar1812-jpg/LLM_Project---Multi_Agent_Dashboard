@@ -1,0 +1,11 @@
+ollama run mistral
+ollama pull qwen2.5:0.5b
+python -m streamlit run app.py
+python -m uvicorn main:app --reload
+
+Queries
+1. Explain how photosynthesis works and why it is important for life on Earth. Include the main stages and key outputs.
+2. What is the capital of France?
+3. Explain how a B+ tree is used in database indexing and why it is preferred over a binary search tree in DBMS.
+4. Two transactions T1 and T2 are executing concurrently. T1 reads a value and T2 updates it before T1 commits. Explain what anomaly can occur and how locking prevents it.
+5. Can you calculate the 15th Fibonacci number using a Python script, then search the web to find out who discovered the Fibonacci sequence, and finally combine these two facts into a short summary

@@ -1,0 +1,106 @@
+[
+    {
+        "query": "Explain how photosynthesis works and why it is important for life on Earth. Include the main stages and key outputs",
+        "rating": 5,
+        "preferred": "multiagent",
+        "planner_quality": "",
+        "executor_quality": "",
+        "critic_quality": ""
+    },
+    {
+        "query": "Explain how photosynthesis works and why it is important for life on Earth. Include the main stages and key outputs",
+        "rating": 5,
+        "preferred": "advanced agent loop",
+        "planner_quality": "",
+        "executor_quality": "",
+        "critic_quality": ""
+    },
+    {
+        "query": "Explain how photosynthesis works and why it is important for life on Earth. Include the main stages and key outputs",
+        "rating": 3,
+        "preferred": "normal",
+        "planner_quality": "",
+        "executor_quality": "",
+        "critic_quality": ""
+    },
+    {
+        "query": "Two transactions T1 and T2 are executing concurrently. T1 reads a value and T2 updates it before T1 commits. Explain what anomaly can occur and how locking prevents it.",
+        "rating": 5,
+        "preferred": "multiagent",
+        "planner_quality": "",
+        "executor_quality": "",
+        "critic_quality": ""
+    },
+    {
+        "query": "Two transactions T1 and T2 are executing concurrently. T1 reads a value and T2 updates it before T1 commits. Explain what anomaly can occur and how locking prevents it.",
+        "rating": 5,
+        "preferred": "advanced agent loop",
+        "planner_quality": "",
+        "executor_quality": "",
+        "critic_quality": ""
+    },
+    {
+        "query": "Two transactions T1 and T2 are executing concurrently. T1 reads a value and T2 updates it before T1 commits. Explain what anomaly can occur and how locking prevents it.",
+        "rating": 2,
+        "preferred": "normal",
+        "planner_quality": "",
+        "executor_quality": "",
+        "critic_quality": ""
+    },
+    {
+        "query": "Explain how a B+ tree is used in database indexing and why it is preferred over a binary search tree in DBMS.",
+        "rating": 5,
+        "preferred": "multiagent",
+        "planner_quality": "",
+        "executor_quality": "",
+        "critic_quality": ""
+    },
+    {
+        "query": "Explain how a B+ tree is used in database indexing and why it is preferred over a binary search tree in DBMS.",
+        "rating": 5,
+        "preferred": "advanced agent loop",
+        "planner_quality": "",
+        "executor_quality": "",
+        "critic_quality": ""
+    },
+    {
+        "query": "Explain how a B+ tree is used in database indexing and why it is preferred over a binary search tree in DBMS.",
+        "rating": 4,
+        "preferred": "normal",
+        "planner_quality": "",
+        "executor_quality": "",
+        "critic_quality": ""
+    },
+    {
+        "query": "Can you calculate the 15th Fibonacci number using a Python script, then search the web to find out who discovered the Fibonacci sequence, and finally combine these two facts into a short summary",
+        "rating": 3,
+        "preferred": "normal",
+        "planner_quality": "",
+        "executor_quality": "",
+        "critic_quality": ""
+    },
+    {
+        "query": "Can you calculate the 15th Fibonacci number using a Python script, then search the web to find out who discovered the Fibonacci sequence, and finally combine these two facts into a short summary",
+        "rating": 5,
+        "preferred": "multiagent",
+        "planner_quality": "",
+        "executor_quality": "",
+        "critic_quality": ""
+    },
+    {
+        "query": "Can you calculate the 15th Fibonacci number using a Python script, then search the web to find out who discovered the Fibonacci sequence, and finally combine these two facts into a short summary",
+        "rating": 5,
+        "preferred": "advanced agent loop",
+        "planner_quality": "",
+        "executor_quality": "",
+        "critic_quality": ""
+    },
+    {
+        "query": "Explain how photosynthesis works and why it is important for life on Earth. Include the main stages and key outputs.",
+        "rating": 5,
+        "preferred": "multiagent",
+        "planner_quality": "",
+        "executor_quality": "",
+        "critic_quality": ""
+    }
+]
